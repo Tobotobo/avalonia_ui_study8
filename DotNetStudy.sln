@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetStudy", "DotNetStudy\DotNetStudy.csproj", "{6110F21F-0B65-47E0-A768-7E0F20259F56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetStudy.Desktop", "DotNetStudy.Desktop\DotNetStudy.Desktop.csproj", "{7C64209A-5CFA-4458-B69F-5B3802C0317B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetStudy.Browser", "DotNetStudy.Browser\DotNetStudy.Browser.csproj", "{A6DCF40D-51AB-4990-A264-8B7A34158108}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6110F21F-0B65-47E0-A768-7E0F20259F56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6110F21F-0B65-47E0-A768-7E0F20259F56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6110F21F-0B65-47E0-A768-7E0F20259F56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6110F21F-0B65-47E0-A768-7E0F20259F56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C64209A-5CFA-4458-B69F-5B3802C0317B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C64209A-5CFA-4458-B69F-5B3802C0317B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C64209A-5CFA-4458-B69F-5B3802C0317B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C64209A-5CFA-4458-B69F-5B3802C0317B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6DCF40D-51AB-4990-A264-8B7A34158108}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6DCF40D-51AB-4990-A264-8B7A34158108}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6DCF40D-51AB-4990-A264-8B7A34158108}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6DCF40D-51AB-4990-A264-8B7A34158108}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
